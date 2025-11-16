@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" class="no-js" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ayush Patel — Portfolio</title>
+    <meta name="description" content="Ayush Patel — Developer & 3D artist building interactive experiences with code, game engines, and 3D art." />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:title" content="Ayush Patel — Portfolio" />
+    <meta property="og:description" content="Developer & 3D artist building interactive experiences with code, game engines, and 3D art." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="index.html" />
+    <meta property="og:image" content="assets/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preload" href="styles/main.css" as="style" />
+    <link rel="stylesheet" href="styles/main.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <link rel="icon" href="assets/bear.png">
+
+    <script>document.documentElement.classList.remove('no-js');</script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Home">
+          <img src="assets/bear.png" alt="Logo" width="28" height="28" style="display:block; border-radius:8px;"/>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a class="social" href="https://github.com/Ayush-Patel-56" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.2-3.37-1.2-.46-1.15-1.12-1.46-1.12-1.46-.91-.63.07-.62.07-.62 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.84.09-.66.35-1.1.63-1.36-2.22-.26-4.56-1.11-4.56-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.28.1-2.67 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.9-1.29 2.74-1.02 2.74-1.02.56 1.39.21 2.42.11 2.67.64.7 1.02 1.6 1.02 2.69 0 3.84-2.34 4.67-4.57 4.92.36.31.68.92.68 1.86v2.76c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          </a>
+          <a class="social" href="https://www.linkedin.com/in/ayush-patel-15429b359" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.34 17.34v-7H5.67v7h2.67Zm-.07-8.3A1.55 1.55 0 1 0 6.7 7.5a1.55 1.55 0 0 0 1.56 1.55ZM18.33 17.34v-3.77c0-2.02-1.08-2.96-2.52-2.96a2.18 2.18 0 0 0-1.99 1.1h-.03v-.94H11.2v6.57h2.59V13.9c0-.9.17-1.77 1.28-1.77 1.1 0 1.12 1.03 1.12 1.83v3.38h2.14Z"/></svg>
+          </a>
+          <button id="theme-toggle" class="btn btn-ghost" aria-label="Toggle color theme" title="Toggle color theme">
+            <span class="icon">🌙</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Introduction">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow" data-animate="stagger">Hi — I'm Ayush Patel</p>
+            <h1 class="display" data-animate="stagger">I build interactive experiences with code, game engines, and 3D art.</h1>
+            <p class="lead" data-animate="stagger">Developer & 3D artist crafting delightful, high-performance apps, games, tools, and web experiences.</p>
+            <div class="cta" data-animate="stagger">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="/about.html" class="btn btn-outline">About Me</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <canvas id="bg-canvas" class="bg-canvas" width="800" height="600"></canvas>
+          </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+          <span></span>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-label="Projects">
+        <div class="container">
+          <header class="section-header" style="display:flex; align-items:center; gap:.75rem; flex-wrap: wrap;">
+            <img alt="Ayush Patel" width="44" height="44" style="border-radius:999px; border:1px solid var(--border); object-fit:cover; object-position:center; background:var(--bg-elev);" src="assets/bear.png" />
+            <div>
+              <h2>Featured Projects</h2>
+              <p>Selected work across web, tools, and game engines.</p>
+            </div>
+          </header>
+
+          <div id="projects-grid" class="projects-grid" data-columns>
+            <!-- populated by JS from projects/projects.json -->
+          </div>
+        </div>
+      </section>
+
+      
+
+      <section id="about" class="section" aria-label="About">
+        <div class="container">
+          <header class="section-header">
+            <h2>About</h2>
+            <p>Short bio and capabilities.</p>
+          </header>
+          <div class="prose stack-md">
+            <p>I'm a developer and 3D artist who ships interactive apps, games, and tools. I work with Unity, Unreal Engine, Blender, and create web experiences using HTML, CSS, and JavaScript. I enjoy solving technical problems and crafting delightful user interactions.</p>
+            <div class="skills-grid">
+              <div>
+                <h3>Languages</h3>
+                <ul class="chips" role="list">
+                  <li class="chip">HTML</li>
+                  <li class="chip">CSS (All frameworks)</li>
+                  <li class="chip">JavaScript</li>
+                  <li class="chip">Python</li>
+                  <li class="chip">C++</li>
+                  <li class="chip">C#</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Tools & Engines</h3>
+                <ul class="chips" role="list">
+                  <li class="chip">Unity</li>
+                  <li class="chip">Unreal Engine</li>
+                  <li class="chip">Blender</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Design Tools</h3>
+                <ul class="chips" role="list">
+                  <li class="chip">Adobe Photoshop</li>
+                  <li class="chip">Adobe Lightroom</li>
+                  <li class="chip">Adobe After Effects</li>
+                  <li class="chip">Adobe Premiere Pro</li>
+                  <li class="chip">Adobe Illustrator</li>
+                </ul>
+              </div>
+            </div>
+            <div class="meters">
+              <div class="meter"><span style="--value: 90%" aria-label="JavaScript proficiency 90%"></span><label>JavaScript</label></div>
+              <div class="meter"><span style="--value: 85%" aria-label="C# proficiency 85%"></span><label>C#</label></div>
+              <div class="meter"><span style="--value: 80%" aria-label="C++ proficiency 80%"></span><label>C++</label></div>
+              <div class="meter"><span style="--value: 88%" aria-label="Unity proficiency 88%"></span><label>Unity</label></div>
+              <div class="meter"><span style="--value: 75%" aria-label="Unreal proficiency 75%"></span><label>Unreal Engine</label></div>
+            </div>
+            <div class="stack-md">
+              <h3>Education</h3>
+              <p><strong>Polaris School Of Technology</strong> — 1st year student, B.Tech CSE (AI & ML)</p>
+            </div>
+            <ol class="timeline">
+              <li>
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <h3>2025 — Present</h3>
+                  <p>Independent developer shipping interactive demos and tools.</p>
+                </div>
+              </li>
+              <li>
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <h3>2023 — 2025</h3>
+                  <p>Built web experiences and prototypes with a focus on performance and UX.</p>
+                </div>
+              </li>
+            </ol>
+            <p>
+              <a class="btn btn-primary" href="assets/resume.pdf" download>Download Résumé</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt" aria-label="Contact">
+        <div class="container narrow">
+          <header class="section-header">
+            <h2>Contact</h2>
+            <p>Quick ways to reach me.</p>
+          </header>
+          <ul class="contact-list" style="list-style:none; padding-left:0; display:grid; gap:.6rem;">
+            <li><strong>Email:</strong> <a id="email-link" href="mailto:ayushpatel2731@gmail.com" data-copy="ayushpatel2731@gmail.com">ayushpatel2731@gmail.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Ayush-Patel-56" target="_blank" rel="noopener">github.com/Ayush-Patel-56</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ayush-patel-15429b359" target="_blank" rel="noopener">linkedin.com/in/ayush-patel-15429b359</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <div class="footer-brand">© <span id="year"></span> Ayush Patel</div>
+        <nav class="footer-nav" aria-label="Secondary">
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="assets/resume.pdf" download>Résumé</a>
+        </nav>
+        <div class="footer-socials">
+          <a href="https://github.com/Ayush-Patel-56" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/ayush-patel-15429b359" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal" aria-hidden="true" aria-labelledby="project-title" role="dialog">
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-dialog" role="document" tabindex="-1">
+        <button class="modal-close" aria-label="Close" data-close>✕</button>
+        <article class="project-detail">
+          <header>
+            <h3 id="project-title"></h3>
+            <p id="project-subtitle" class="muted"></p>
+          </header>
+          <div class="project-media">
+            <img id="project-image" alt="" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <h4>Overview</h4>
+            <p id="project-description"></p>
+            <h4>Details</h4>
+            <p id="project-details"></p>
+            <h4>Tech</h4>
+            <ul id="project-tech" class="chips" role="list"></ul>
+          </div>
+          <footer class="project-links">
+            <a id="project-demo" class="btn btn-primary" href="#" target="_blank" rel="noopener">Live Demo</a>
+            <a id="project-github" class="btn btn-outline" href="#" target="_blank" rel="noopener">GitHub</a>
+          </footer>
+        </article>
+      </div>
+    </div>
+
+    <script type="module" src="scripts/main.js"></script>
+  </body>
+</html>

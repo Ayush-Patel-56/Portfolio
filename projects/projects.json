@@ -1,0 +1,59 @@
+{
+  "projects": [
+    {
+      "title": "Procedural VFX Pack",
+      "subtitle": "Shader-driven effects and particles",
+      "description": "A collection of real-time shader effects designed for games and web demos.",
+      "details": "Optimized for performance with GPU instancing and minimal overdraw. Includes trails, glows, and noise displacements.",
+      "tech": ["Shader", "WebGL", "JavaScript"],
+      "thumbnail": "assets/1.jpg",
+      "image": "assets/1.jpg",
+      "demo": "#",
+      "github": "https://github.com/Ayush-Patel-56"
+    },
+    {
+      "title": "Level Design Toolkit",
+      "subtitle": "Editor tooling for rapid layout",
+      "description": "Grid-based snapping, modular prefabs, and validation tools.",
+      "details": "Accelerates blockouts and iteration. Export reports and auto-fix common scene issues.",
+      "tech": ["C#", "Unity"],
+      "thumbnail": "assets/2.jpg",
+      "image": "assets/2.jpg",
+      "demo": "#",
+      "github": "https://github.com/Ayush-Patel-56"
+    },
+    {
+      "title": "Gameplay Sandbox",
+      "subtitle": "Movement and feel exploration",
+      "description": "Prototype for traversal, juice, and responsive controls.",
+      "details": "Focus on player feedback loops with camera sway, coyote time, and input buffering.",
+      "tech": ["Unreal", "Blueprints"],
+      "thumbnail": "assets/3.jpg",
+      "image": "assets/3.jpg",
+      "demo": "#",
+      "github": "https://github.com/Ayush-Patel-56"
+    },
+    {
+      "title": "Web Portfolio Engine",
+      "subtitle": "Motion-driven UI & a11y",
+      "description": "Template featuring IntersectionObserver, CSS vars, and micro-interactions.",
+      "details": "Polished animations with low JS overhead. Accessible modals and keyboard navigation.",
+      "tech": ["HTML", "CSS", "JavaScript"],
+      "thumbnail": "assets/4.jpg",
+      "image": "assets/4.jpg",
+      "demo": "#",
+      "github": "https://github.com/Ayush-Patel-56"
+    },
+    {
+      "title": "3D Asset Pipeline",
+      "subtitle": "Blender → Engine automation",
+      "description": "Batch export meshes, generate LODs, and pack textures.",
+      "details": "CLI tools and scripts to standardize imports across projects.",
+      "tech": ["Blender", "Python"],
+      "thumbnail": "assets/5.jpg",
+      "image": "assets/5.jpg",
+      "demo": "#",
+      "github": "https://github.com/Ayush-Patel-56"
+    }
+  ]
+}
